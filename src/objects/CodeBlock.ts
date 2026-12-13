@@ -1,8 +1,8 @@
 import { Color, getTextContentLength, Group, Mask, Rectangle, Text } from "presenter";
 
 import githubDark from "../assets/code-themes/githubDark.json";
-import { CodeBlockContent } from "../types/CodeBlockContent";
-import { CodeBlockTheme } from "../types/CodeBlockTheme";
+import { type CodeBlockContent } from "../types/CodeBlockContent";
+import { type CodeBlockTheme } from "../types/CodeBlockTheme";
 import { CodeFragment } from "../types/CodeFragment";
 import { getCodeBlockTextUnits } from "../utils/getCodeBlockTextUnits";
 

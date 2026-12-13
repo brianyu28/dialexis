@@ -1,0 +1,8 @@
+allowBuilds:
+  esbuild: true
+  # Only needed for exporting presentations
+  skia-canvas: false
+
+# Allow new versions of Presenter.js to be used right away
+minimumReleaseAgeExclude:
+  - presenter

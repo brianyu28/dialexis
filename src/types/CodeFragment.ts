@@ -1,6 +1,6 @@
 import { Text } from "presenter";
 
-import { CodeBlockContent } from "./CodeBlockContent";
+import { type CodeBlockContent } from "./CodeBlockContent";
 
 export interface CodeFragment {
   readonly code: CodeBlockContent | string;

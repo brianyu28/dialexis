@@ -11,7 +11,7 @@ export default defineConfig([
     extends: ["js/recommended"],
     languageOptions: { globals: globals.browser },
   },
-  globalIgnores(["dist/**", "packages/**", "jest.config.js", "vite.config.ts"]),
+  globalIgnores(["dist/**", "jest.config.cjs"]),
   tseslint.configs.recommended,
   {
     rules: {

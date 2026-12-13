@@ -1,21 +1,29 @@
 {
   "compilerOptions": {
-    "allowJs": true,
-    "allowSyntheticDefaultImports": true,
-    "declaration": true,
-    "exactOptionalPropertyTypes": true,
-    "module": "node16",
-    "moduleResolution": "node16",
-    "noImplicitAny": true,
-    "noUncheckedIndexedAccess": true,
-    "outDir": "./dist/",
-    "resolveJsonModule": true,
-    "rootDir": "./src",
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["vite/client"],
     "skipLibCheck": true,
-    "sourceMap": true,
-    "strictPropertyInitialization": true,
-    "strictNullChecks": true,
-    "target": "ES2022"
+
+    /* Bundler mode */
+    "allowImportingTsExtensions": true,
+    "moduleDetection": "force",
+    "moduleResolution": "bundler",
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "verbatimModuleSyntax": true,
+
+    /* Linting */
+    "strict": true,
+    "erasableSyntaxOnly": true,
+    "exactOptionalPropertyTypes": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "noUncheckedSideEffectImports": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true
   },
-  "exclude": ["./packages", "./dist", "./vite.config.ts", "./eslint.config.mts", "./jest.config.js"]
+  "include": ["src", "starter/src"]
 }

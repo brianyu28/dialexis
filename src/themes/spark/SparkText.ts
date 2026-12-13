@@ -1,4 +1,4 @@
-import { FontWeight, Text as NativeText, TextContent } from "presenter";
+import { FontWeight, Text as NativeText, type TextContent } from "presenter";
 
 import { SparkColor, SparkFont, SparkFontSize } from "./SparkConstants";
 

@@ -1,7 +1,7 @@
 import { Color, FontWeight, TextUnit } from "presenter";
 
-import { CodeBlockContent } from "../types/CodeBlockContent";
-import { CodeBlockTheme } from "../types/CodeBlockTheme";
+import { type CodeBlockContent } from "../types/CodeBlockContent";
+import { type CodeBlockTheme } from "../types/CodeBlockTheme";
 
 export function getCodeBlockTextUnits(
   content: CodeBlockContent | string,
